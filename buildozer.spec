@@ -12,7 +12,7 @@ requirements = python3,kivy==2.3.1,kivymd==1.2.0,pillow,pyjnius,android
 
 android.permissions = INTERNET
 
-presplash.filename = %(source.dir)s/app.png
+presplash.filename = %(source.dir)s/web.png
 
 icon.filename = %(source.dir)s/icon.png
 
