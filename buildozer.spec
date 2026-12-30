@@ -1,6 +1,6 @@
 [app]
-title = My Webview 
-package.name = mywebview
+title = My Webbrowser
+package.name = mywebbrowser
 package.domain = org.example
 
 source.dir = .
