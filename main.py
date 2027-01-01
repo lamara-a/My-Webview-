@@ -76,6 +76,9 @@ class WebViewApp(MDApp):
     def retour(self):
         if self.webview and self.webview.canGoBack():
             self.webview.goBack()
+        else:
+            self.stop()
+        
 
     @run_on_ui_thread
     def accueil(self):
