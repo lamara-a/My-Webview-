@@ -5,9 +5,13 @@ package.domain = org.lamara
 
 source.dir = .
 source.include_exts = py,png,jpg,kv,ttf
-version = 1.0
+version = 1.1
 
 requirements = python3,kivy==2.3.0,kivymd==1.2.0,pillow,pyjnius,android,yt-dlp,certifi,openssl,sqlite3
+
+presplash.filename = %(source.dir)s/downloader.png
+
+icon.filename = %(source.dir)s/icon.png
 
 orientation = portrait
 fullscreen = 0
