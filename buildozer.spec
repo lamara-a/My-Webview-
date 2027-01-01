@@ -1,30 +1,25 @@
 [app]
-title = My Webbrowser
-package.name = mywebbrowser
-package.domain = org.example
+title = Video Web
+package.name = videoweb
+package.domain = org.lamara
 
 source.dir = .
-source.include_exts = py,png,jpg,kv,atlas
+source.include_exts = py,png,jpg,kv,ttf
+version = 1.0
 
-version = 0.1
-
-requirements = python3,kivy==2.3.1,kivymd==1.2.0,pillow,pyjnius,android
-
-android.permissions = INTERNET
-
-presplash.filename = %(source.dir)s/web.png
-
-icon.filename = %(source.dir)s/icon.png
+requirements = python3,kivy==2.3.0,kivymd==1.2.0,pillow,pyjnius,android,yt-dlp,certifi,openssl,sqlite3
 
 orientation = portrait
 fullscreen = 0
 
+android.permissions = INTERNET,ACCESS_NETWORK_STATE,(name=android.permission.WRITE_EXTERNAL_STORAGE;maxSdkVersion=29),(name=android.permission.READ_EXTERNAL_STORAGE;maxSdkVersion=32)
 android.api = 34
-android.minapi = 21
+android.minapi = 24
 android.ndk = 25b
-android.archs = arm64-v8a
+android.archs = arm64-v8a, armeabi-v7a
 android.accept_sdk_license = True
 
+# version fixe de python-for-android (Python 3.11, compatible Kivy 2.3.0)
 p4a.branch = v2024.01.21
 
 [buildozer]
